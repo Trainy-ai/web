@@ -77,7 +77,7 @@
     "dexie": "^4.0.11",
     "dexie-react-hooks": "^1.1.7",
     "dotenv-cli": "^8.0.0",
-    "echarts": "^5.6.0",
+    "echarts": "^6.1.0",
     "echarts-for-react": "^3.0.3",
     "framer-motion": "^12.6.5",
     "gif.js": "^0.2.0",
